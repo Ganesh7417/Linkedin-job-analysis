@@ -1,0 +1,8 @@
+Job Demand Recommendations
+===========================
+
+Top Job Roles:
+Data Analyst, Data Scientist, Software Engineer, Business Analyst, Machine Learning Engineer, Data Engineer, Backend Developer, Frontend Developer, AI Researcher, Full Stack Developer
+
+Top Cities for Jobs:
+New York, San Francisco, London, Bangalore, Toronto
